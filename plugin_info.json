@@ -6,8 +6,6 @@
   "description": "Marcadores, contraseñas, pestañas y contenedores en todos tus equipos, cifrados de extremo a extremo en tu propia nube (carpeta sincronizada o WebDAV).",
   "premium": false,
   "price": 0,
-  "currency": "EUR",
-  "billing_cycle": "free",
   "trial_days": 0,
   "category": "network",
   "tags": [

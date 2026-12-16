@@ -1,12 +1,12 @@
 # Katphi Sync
 
-Plugin premium para el navegador [Katphi](https://katphi.com).
+Plugin gratuito y de código abierto para el navegador [Katphi](https://katphi.com).
 
 | | |
 |---|---|
 | Identificador | `katphi_sync` |
 | Versión | 1.0.2 |
-| Tipo | Premium (7 días de prueba) |
+| Tipo | Gratuito (código abierto, MIT) |
 | Navegador mínimo | 3.6.0 |
 | Dependencias | `cryptography`, `requests` (ya las trae el navegador) |
 
@@ -112,7 +112,7 @@ pip install "PySide6>=6.8.0" cryptography requests pytest
 python3 -m pytest -q
 ```
 
-Para probarlo en el navegador sin licencia, desde el código fuente: copiar la carpeta en
+Para probarlo en el navegador desde el código fuente: copiar la carpeta en
 `plugins/katphi_sync/` y arrancar con `KATPHI_DEV=1 python3 main.py`.
 
 ## Licencia
