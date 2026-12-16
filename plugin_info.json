@@ -1,0 +1,53 @@
+{
+  "id": "katphi_sync",
+  "name": "Katphi Sync",
+  "version": "1.0.2",
+  "author": "Katphi Team",
+  "description": "Marcadores, contraseñas, pestañas y contenedores en todos tus equipos, cifrados de extremo a extremo en tu propia nube (carpeta sincronizada o WebDAV).",
+  "premium": false,
+  "price": 0,
+  "currency": "EUR",
+  "billing_cycle": "free",
+  "trial_days": 0,
+  "category": "network",
+  "tags": [
+    "sync",
+    "sincronización",
+    "e2e",
+    "encryption",
+    "bookmarks",
+    "passwords",
+    "webdav"
+  ],
+  "features": [
+    "Cifrado de extremo a extremo (AES-256-GCM, clave derivada con scrypt)",
+    "Sin servidor de Katphi: tu carpeta sincronizada o tu WebDAV (Nextcloud, ownCloud, NAS)",
+    "Marcadores y carpetas, incluida la barra de favoritos",
+    "Contraseñas del gestor del navegador",
+    "Pestañas abiertas en tus otros equipos",
+    "Con Containers: contenedores y sitios asignados",
+    "Fusión por elemento: gana el último cambio y los borrados se propagan",
+    "Lista de equipos conectados y cambio de frase sin perder datos"
+  ],
+  "requirements": {
+    "min_browser_version": "3.6.1",
+    "dependencies": [
+      "cryptography",
+      "requests"
+    ]
+  },
+  "permissions": [
+    "web_access",
+    "file_system",
+    "network_access",
+    "ui_modification"
+  ],
+  "icon": "assets/sync.svg",
+  "homepage": "https://katphi.com",
+  "repository": "https://github.com/Viktoriusw/plugin-katphi-sync",
+  "changelog": {
+    "1.0.1": "Precio en euros",
+    "1.0.0": "Versión inicial"
+  },
+  "min_browser_version": "3.6.1"
+}
